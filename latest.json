@@ -1,11 +1,11 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2",
-  "notes": "เล่นเสียงจีนดังสุด จบแล้วคืนระดับเดิม",
+  "versionCode": 13,
+  "versionName": "1.3",
+  "notes": "ฟังคำเพี้ยนได้ (dict) และเล่นคำปลุกครบ",
   "apk": {
-    "name": "CarSeatVoice-1.2.apk",
-    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.2.apk",
-    "size": 8599840,
-    "sha256": "d31f60e3dd7989f398c9ccf0b22911979a8319eefb303c46cba07bf799b56271"
+    "name": "CarSeatVoice-1.3.apk",
+    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.3.apk",
+    "size": 8641007,
+    "sha256": "7c68032270355c68a9dd43450073813eb4a1c17be62f19418bc46d11036a406f"
   }
 }
