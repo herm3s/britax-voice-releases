@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1",
-  "notes": "ทดสอบระบบอัปเดต",
+  "versionCode": 12,
+  "versionName": "1.2",
+  "notes": "เล่นเสียงจีนดังสุด จบแล้วคืนระดับเดิม",
   "apk": {
-    "name": "CarSeatVoice-1.1.apk",
-    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.1.apk",
+    "name": "CarSeatVoice-1.2.apk",
+    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.2.apk",
     "size": 8599840,
-    "sha256": "b02c48a2b0a65ab1d8160e4527bf360b610cb2dbe8a772b22c51d65f5df12eed"
+    "sha256": "d31f60e3dd7989f398c9ccf0b22911979a8319eefb303c46cba07bf799b56271"
   }
 }
