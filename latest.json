@@ -1,11 +1,11 @@
 {
-  "versionCode": 13,
-  "versionName": "1.3",
-  "notes": "ฟังคำเพี้ยนได้ (dict) และเล่นคำปลุกครบ",
+  "versionCode": 14,
+  "versionName": "1.4",
+  "notes": "ปี๊บเตือนเมื่อไมค์พร้อมรับเสียง",
   "apk": {
-    "name": "CarSeatVoice-1.3.apk",
-    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.3.apk",
-    "size": 8641007,
-    "sha256": "7c68032270355c68a9dd43450073813eb4a1c17be62f19418bc46d11036a406f"
+    "name": "CarSeatVoice-1.4.apk",
+    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.4.apk",
+    "size": 8645103,
+    "sha256": "716a09e6f842dd1474973ac2db8bf71b4e3dda7f758ca7c5d263b31a7bef89ec"
   }
 }
