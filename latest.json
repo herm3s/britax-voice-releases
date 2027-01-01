@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.4",
-  "notes": "ปี๊บเตือนเมื่อไมค์พร้อมรับเสียง",
+  "versionCode": 15,
+  "versionName": "1.5",
+  "notes": "เพิ่มไอคอนแอป",
   "apk": {
-    "name": "CarSeatVoice-1.4.apk",
-    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.4.apk",
-    "size": 8645103,
-    "sha256": "716a09e6f842dd1474973ac2db8bf71b4e3dda7f758ca7c5d263b31a7bef89ec"
+    "name": "CarSeatVoice-1.5.apk",
+    "url": "https://raw.githubusercontent.com/herm3s/britax-voice-releases/main/apk/CarSeatVoice-1.5.apk",
+    "size": 8645340,
+    "sha256": "efaaa34a6b76121e725271ba71a708cebcc55420fecc18b1275e3fc448def179"
   }
 }
